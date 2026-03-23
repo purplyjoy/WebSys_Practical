@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>PIZZA by the SLICE. - Order Form</title>
+<link rel="icon" type="image/png" href="PizzaLogo.png">
+
+<style>
+ body {	
+    font-family: Arial, sans serif;
+    background-color: #fce0d3;
+}
+
+ main {
+     margin: 60px auto;
+     padding: 10px;
+     max-width: 670px;
+     background-color: #fdf6ed;
+     border-radius: 10px;
+     border: 2px solid #ff9966;
+}
+
+fieldset {
+    margin: 20px auto;
+    border-radius: 10px;
+    border: 2px solid #ff9966;
+}
+
+</style>
+</head
+
+<body>
+<main>
+
+
+<form action="#" method="post">
+
+<div style="text-align: center; color:#993333">
+<img src="PizzaLogo.png" alt="Pizza Logo" style="width:150px; margin-top:20px">
+<h1>PIZZA by the SLICE.</h1>
+<p>Build and place your pizza order below.</p>
+</div>
+
+<fieldset style="background-color: #fce0d3">
+<legend style="color:#993333"><b>Personal Details</b></legend>
+
+<div style="display:grid; margin:10px auto">
+<label for="name" style="color: #4d4d4d"><b>Full Name</b></label>
+<input type="text" id="name" placeholder="Enter your full name" required style="border-radius:10px; padding:10px; border: 1px solid #ff9966; color:#999999">
+</div>
+
+<div>
+<label for="email"><b>Email</b></label>
+<input type="email" id="email" placeholder="name@example.com" required>
+</div>
+
+<div>
+<label for="phone"><b>Phone Number</b></label>
+<input type="tel" id="phone" pattern="[0-9] {1-11}" placeholder="Digits only" required>
+</div>
+
+</fieldset>
+
+<fieldset>
+<legend><b>Pizza Size</b></legend>
+</fieldset>
+
+</body>
+</html>
